@@ -13,8 +13,8 @@
 .hero-container{
     width: 80vw;
     height: 70vh;
-    border: 3px solid red;
-    overflow: top;
+    /* border: 3px solid red; */
+    /* overflow: top; */
 }
 .header-container{
     display: flex;
@@ -24,7 +24,7 @@
     color: white;
     justify-content: space-between;
     align-items: center;
-    padding: 0 10px;
+    /* padding: 0 10px; */
 }
 .left{
     font-size: 2rem;
@@ -37,4 +37,41 @@
 .right ul li{
     list-style-type: none;
     cursor: pointer;
+}
+.hero-section{
+    height: 100%;
+    width: 100%;
+    /* border: 1px solid white; */
+    color: white;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+}
+.hero-left{
+    display: flex;
+    width: 50%;
+    /* align-items: center; */
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 15px;
+    padding-right: 50px;
+    
+}
+.hero-btns{
+    padding: 10px 20px;
+    width: 100px;
+    cursor: pointer;
+}
+.hero-right{
+    width: 50%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    
+}
+.img-section{
+    width: 500px;
+    height: 270px;
+    border: 1px solid white;
+    background-color: rgba(214, 214, 214,.5);
 }
