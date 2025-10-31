@@ -9,6 +9,7 @@
     background-color: #1f2938;
     display: flex;
     justify-content: center;
+    /* flex-direction: column; */
 }
 .hero-container{
     width: 80vw;
@@ -74,4 +75,104 @@
     height: 270px;
     border: 1px solid white;
     background-color: rgba(214, 214, 214,.5);
+}
+.info-container{
+    display: flex;
+    justify-content: center;
+}
+.info-section{
+    height: 430px;
+    width: 80vw;
+    /* background-color: rgb(231, 231, 231); */
+}
+.info-title{
+    text-align: center;
+    margin-top: 50px;
+}
+.info-box{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    column-gap: 30px;
+    /* row-gap: 30px; */
+}
+.box-one{
+    height: 150px;
+    width: 150px;
+}
+
+.box{
+    height: 100%;
+    width: 100%;
+    border: 4px solid skyblue;
+    border-radius: 10px;
+}
+.text{
+    margin-top: 30px;
+    text-align: justify;
+
+}
+.quote-section{
+    height: 300px;
+    background-color: rgb(212, 212, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7rem;
+}
+.quotes{
+    width: 50vw;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    /* margin-top: 100px; */
+    text-align: justify;
+}
+.quotes p{
+    /* text-align: justify; */
+
+}
+.action-section{
+    height: 300px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    /* row-gap: 20px; */
+}
+.second-box{
+    height: 150px;
+    width: 80vw;
+    background-color: #3b82f3;
+    border-radius: 10px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    padding: 0 100px;
+    /* row-gap: 20px; */
+    /* flex: 1; */
+}
+.btn-area{
+    height: 100%;
+    flex: 1;
+    /* border: 2px solid white; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-area button{
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.footer-section{
+    height: 100px;
+    width: 100vw;
+    background-color: #1f2938;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
